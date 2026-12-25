@@ -27,7 +27,7 @@ for (const asset of assets) {
     await access(destination)
   } catch {
     const response = await fetch(`${source}/${asset}`)
-    if (!response.ok) throw new Error(`Unable to fetch ${asset}: HTTP ${response.status()}`)
+    if (!response.ok) throw new Error(`Unable to fetch ${asset}: HTTP ${response.status}`)
     const contentType = response.headers.get('content-type') || ''
     if (!contentType.startsWith('image/')) throw new Error(`Unexpected content type for ${asset}: ${contentType}`)
     await writeFile(destination, Buffer.from(await response.arrayBuffer()))
