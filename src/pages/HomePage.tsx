@@ -137,6 +137,22 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="business-home">
+        <div className="business-home__heading">
+          <p className="eyebrow">(for established businesses / procurement teams)</p>
+          <h2>Better total cost. Fewer expensive surprises.</h2>
+        </div>
+        <div className="business-home__body">
+          <p>Established businesses do not need another supplier directory. They need comparable quotations, supplier evidence, controlled reorders, and a clear view of what each route costs after commission.</p>
+          <p>When better factory pricing, negotiation, freight coordination, and avoided errors exceed the fee, savings can remain after Lumenix is paid. When they do not, the honest answer is to keep the current route.</p>
+          <div className="business-home__links">
+            <Link to="/china-sourcing-for-established-brands/" className="text-link">See the business case <ArrowUpRight aria-hidden="true" /></Link>
+            <Link to="/after-commission-savings-calculator/" className="text-link">Calculate after-commission savings <ArrowUpRight aria-hidden="true" /></Link>
+            <Link to="/resources/" className="text-link">Download buyer templates <ArrowUpRight aria-hidden="true" /></Link>
+          </div>
+        </div>
+      </section>
+
       <section id="evidence" className="evidence-section">
         <div className="section-heading section-heading--light">
           <p className="eyebrow">(field notes / evidence over claims)</p>

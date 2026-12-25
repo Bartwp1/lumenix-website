@@ -15,6 +15,10 @@ ROUTES = [
     "/guides/clothing-supplier-comparison/",
     "/guides/multi-sku-reorder-management/",
     "/about/",
+    "/china-sourcing-for-established-brands/",
+    "/after-commission-savings-calculator/",
+    "/resources/",
+    "/sourcing-agent-vs-factory-direct/",
     "/privacy/",
     "/terms/",
 ]

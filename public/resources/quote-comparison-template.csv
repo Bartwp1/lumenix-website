@@ -1,0 +1,20 @@
+Cost field,Current route,Alternative route,Notes
+Product and specification,Enter exact product and specification,Enter exact product and specification,Do not compare non-equivalent items
+Quantity,Enter quantity,Enter quantity,Use same quantity and variants
+Ex-factory price (USD),0,0,Enter supplier product price
+Domestic China freight (USD),0,0,Freight to actual 3PL or port
+Samples (USD),0,0,Product and courier costs
+Inspection or testing (USD),0,0,Third-party scope and acceptance criteria
+International freight (USD),0,0,Use same route and delivery terms
+Fulfilment and receiving (USD),0,0,Storage pick pack prep and receiving
+Customs and duties (USD),0,0,Confirm classification with broker
+Payment and FX charges (USD),0,0,Include card bank and conversion costs
+Other costs (USD),0,0,Packaging consolidation or project-specific costs
+Commission base (USD),0,0,Alternative ex-factory plus domestic China freight
+Commission rate (%),0,0,Use written quoted rate
+Commission amount (USD),0,0,Commission base multiplied by rate divided by 100
+Total landed cost (USD),0,0,Sum all cost lines including commission
+Net difference (USD),0,0,Current total minus alternative total
+Difference (%),0,0,Net difference divided by current total
+Open risks and assumptions,Enter unresolved items,Enter unresolved items,Mark unknown values rather than guessing
+Final decision and owner,Enter decision and approver,Enter decision and approver,Record date and written approval

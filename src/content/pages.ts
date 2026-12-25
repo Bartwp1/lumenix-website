@@ -583,6 +583,162 @@ export const pageContents: PageContent[] = [
       title: 'Send a product, a specification, or a sourcing problem for a direct answer',
     },
   },
+  {
+    path: '/china-sourcing-for-established-brands/',
+    title: 'China Sourcing for Established Brands | Lumenix',
+    description: 'China sourcing for established businesses and procurement teams: comparable quotes, supplier verification, repeat orders and after-commission cost control.',
+    eyebrow: 'FOR ESTABLISHED BUSINESSES / PROCUREMENT',
+    h1: 'Your business is established. Your sourcing should be controlled.',
+    answer: 'Lumenix helps established businesses and procurement teams manage Chinese suppliers through comparable quotations, evidence-led verification, order controls, and recurring replenishment. The goal is a lower total landed cost and fewer expensive surprises—not simply a cheaper factory quote.',
+    kind: 'service',
+    reviewed: '25 December 2026',
+    sections: [
+      {
+        heading: 'What changes when the business is already working',
+        paragraphs: [
+          'An established business does not need another supplier directory or a one-off introduction. It needs a repeatable way to protect margin, maintain specifications, control supplier risk, and keep inventory moving without adding another layer of management overhead.',
+          'Lumenix works as the China-side coordination layer for brands, agencies, wholesalers, and procurement teams. That can mean reviewing an existing supplier, benchmarking a new quotation, managing a complex reorder, or running the full sourcing and replenishment cycle.',
+        ],
+      },
+      {
+        heading: 'How savings can remain after commission',
+        paragraphs: [
+          'The relevant comparison is not factory price versus factory price plus commission. It is the complete cost of each route: product, domestic and international freight, samples, inspections, fulfilment, duties, payment charges, substitutions, delays, defects, and the internal time spent managing them.',
+          'A lower supplier quote can come from comparable factory pricing, MOQ and price-tier checks, supplier negotiation, freight consolidation, or avoiding a costly error. When those benefits exceed the commission, the business can still save money after Lumenix is paid. When they do not, the right answer is to say so before work starts.',
+        ],
+        note: 'No saving is guaranteed. The result depends on the current supplier, product, order pattern, and actual quote. The calculator lets you test your own scenario rather than relying on a marketing percentage.',
+      },
+      {
+        heading: 'Where the commercial value comes from',
+        table: {
+          headers: ['Lever', 'What Lumenix does', 'Why it matters'],
+          rows: [
+            ['Comparable quotations', 'Normalise specification, MOQ, quantity tiers, payment, and lead times', 'Prevents a cheaper-looking but different offer from distorting the decision'],
+            ['Supplier verification', 'Check entity, role, capability, certificate applicant, and exact model', 'Reduces the chance of paying for unsupported claims or the wrong product'],
+            ['Order controls', 'Validate variants, branding, quantities, substitutions, and approvals', 'Avoids wrong-SKU, branding, and specification errors that create expensive rework'],
+            ['Freight coordination', 'Compare domestic routes, consolidation, port and 3PL handoffs', 'Can reduce duplicated handling and make the real delivered cost visible'],
+            ['Recurring operations', 'Carry approved specifications and order history into every replenishment cycle', 'Reduces repeated administration and protects consistency as volume grows'],
+          ],
+        },
+      },
+      {
+        heading: 'Ways to start without changing your whole supply chain',
+        bullets: [
+          'Quote and landed-cost review: compare an existing quotation with the complete alternative cost.',
+          'Supplier verification: check an existing or proposed supplier before the next payment.',
+          'Reorder health check: look for variant, MOQ, substitution, approval, and receiving failures.',
+          'Ongoing replenishment: move recurring purchase orders into a controlled weekly operating rhythm.',
+          'Agency or wholesale backend: use Lumenix as the China-side coordinator for your own client or internal team.',
+        ],
+      },
+      {
+        heading: 'What your team receives',
+        bullets: [
+          'Comparable quotations with unresolved differences and exclusions visible.',
+          'Supplier evidence and a clear record of what remains unconfirmed.',
+          'Line-level order and approval records with substitutions surfaced.',
+          'Production milestones, exception ownership, and next actions.',
+          'Freight and receiving handoffs with the relevant documents.',
+        ],
+        note: 'Your team keeps final product, supplier, destination-compliance, and importer-of-record decisions. Lumenix coordinates the work and makes the trade-offs visible.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can Lumenix work with our existing supplier?',
+        answer: 'Yes. The engagement can be limited to a quotation review, supplier verification, a specific reorder problem, or an independent comparison. You do not need to replace your supplier or move the whole supply chain to start.',
+      },
+      {
+        question: 'Can an established business really save money after paying commission?',
+        answer: 'It can, when the benefits of comparable factory pricing, negotiation, freight coordination, and avoided errors exceed the commission and other project costs. The only reliable way to judge that is to calculate your actual scenario rather than apply a generic percentage.',
+      },
+      {
+        question: 'Is Lumenix only useful for recurring weekly orders?',
+        answer: 'No. One-off verification, quotation benchmarking, sample coordination, and targeted order reviews are also possible. Recurring replenishment is useful when the business wants an ongoing operating cadence rather than repeated one-off projects.',
+      },
+      {
+        question: 'Will we lose control of supplier relationships?',
+        answer: 'No. Specifications, approvals, and supplier decisions remain with your team. Lumenix coordinates the evidence and order process, with roles and responsibilities agreed in writing.',
+      },
+    ],
+    related: {
+      href: '/after-commission-savings-calculator/',
+      label: 'TEST YOUR SCENARIO',
+      title: 'Calculate the complete alternative cost after Lumenix commission',
+    },
+  },
+  {
+    path: '/sourcing-agent-vs-factory-direct/',
+    title: 'Sourcing Agent vs Factory Direct from China | Lumenix',
+    description: 'When to buy direct from a Chinese factory and when a sourcing agent can reduce total cost, supplier risk and operational overhead.',
+    eyebrow: 'BUYER GUIDE / FACTORY DIRECT VS AGENT',
+    h1: 'Factory direct is not always cheaper. It is just a different job.',
+    answer: 'Buying direct from a Chinese factory can work well when the specification is stable, the supplier is proven, and your team can manage verification, production, QC, and logistics. A sourcing agent can add value when those controls are missing, orders are complex, or the cost of errors and internal coordination exceeds the agent’s fee.',
+    kind: 'article',
+    reviewed: '25 December 2026',
+    sections: [
+      {
+        heading: 'When factory direct makes sense',
+        bullets: [
+          'You already have a proven supplier with consistent product quality and reliable lead times.',
+          'Your specification, packaging, compliance documents, and inspection criteria are stable.',
+          'Your team can compare landed costs, negotiate in Chinese or manage supplier communication directly.',
+          'You can follow production, resolve substitutions, arrange inspection, and coordinate freight and receiving.',
+          'The order is simple enough that internal coordination does not create a hidden operational cost.',
+        ],
+      },
+      {
+        heading: 'When an agent can be worth the fee',
+        bullets: [
+          'You need to compare several suppliers or enter a new product category.',
+          'You are unsure whether the supplier is a manufacturer, a trader, or the right capability for the product.',
+          'The order has many variants, MOQ rules, compliance documents, packaging requirements, or substitutions.',
+          'You need supplier verification, samples, production follow-up, QC, and a 3PL or freight handoff.',
+          'A failed order, delay, or wrong specification would cost more than the sourcing fee.',
+        ],
+      },
+      {
+        heading: 'Compare the complete job, not only the price',
+        table: {
+          headers: ['Decision area', 'Factory direct', 'With Lumenix'],
+          rows: [
+            ['Supplier evaluation', 'Your team researches, verifies and compares suppliers', 'Evidence, supplier roles, documents and open risks are organised for you'],
+            ['Quotation', 'You normalise MOQ, specifications, tiers, payment and lead times', 'Quotations are compared against the same written brief and complete cost'],
+            ['Production', 'You chase milestones, substitutions and approvals', 'Order status, exceptions and next actions are coordinated'],
+            ['Quality control', 'You define and arrange samples and inspection', 'Approval gates and third-party inspection can be coordinated'],
+            ['Logistics', 'You arrange domestic freight, export, freight and receiving', 'Domestic routes, consolidation, port and 3PL handoffs are coordinated'],
+            ['Internal time', 'Your team owns every message, document and exception', 'Your team retains decisions while Lumenix coordinates the operating record'],
+          ],
+        },
+      },
+      {
+        heading: 'The honest trade-off',
+        paragraphs: [
+          'An agent is not automatically better. If the supplier is proven and your team already has a controlled process, direct procurement may be the most efficient route. If the comparison is incomplete or the order needs local coordination, the agent’s value can exceed its fee.',
+          'The decision should be made with the complete landed cost, the operational work required, and the cost of likely errors—not with a general claim that factories are always cheaper or agents are always safer.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does using a sourcing agent mean losing the factory relationship?',
+        answer: 'No. The purpose is to coordinate evidence, specifications, orders, and exceptions while your team retains final supplier and product decisions. The exact relationship and communication responsibilities are agreed in the engagement scope.',
+      },
+      {
+        question: 'Can Lumenix review a factory I already use?',
+        answer: 'Yes. A review can be limited to the existing supplier, a quotation, a certificate, a sample, or a recurring order problem without requiring you to change factory.',
+      },
+      {
+        question: 'How do I calculate whether the agent fee is worth it?',
+        answer: 'Compare your current total landed cost with the alternative ex-factory cost, domestic and international freight, other project costs, and the commission. Include the operational cost and expected error risk where relevant. The calculator on this site provides the basic formula.',
+      },
+    ],
+    related: {
+      href: '/after-commission-savings-calculator/',
+      label: 'COMPARE THE NUMBERS',
+      title: 'Test whether the alternative route costs more or less after commission',
+    },
+  },
 ]
 
 export const pageByPath = Object.fromEntries(pageContents.map((page) => [page.path, page])) as Record<string, PageContent>

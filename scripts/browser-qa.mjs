@@ -12,6 +12,10 @@ const routes = [
   '/guides/clothing-supplier-comparison/',
   '/guides/multi-sku-reorder-management/',
   '/about/',
+  '/china-sourcing-for-established-brands/',
+  '/after-commission-savings-calculator/',
+  '/resources/',
+  '/sourcing-agent-vs-factory-direct/',
   '/privacy/',
   '/terms/',
 ]
@@ -130,6 +134,41 @@ for (const device of [
   }
   if (!navChecks.every((check) => check.pass) || !briefInView || validationErrors !== 3 || !resultVisible || !checks.summaryHasDetails || !checks.whatsappValid || !checks.mailtoValid || !editWorks || !faqOpens || errors.length) failed = true
   interaction.desktop = checks
+  await page.close()
+}
+
+// Calculator and downloadable resources.
+{
+  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } })
+  const errors = []
+  page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()) })
+  page.on('pageerror', (error) => errors.push(error.message))
+  await page.goto(`${base}/after-commission-savings-calculator/`, { waitUntil: 'networkidle' })
+  const initialText = await page.locator('.calculator-result').innerText()
+  await page.locator('#calculator-currentTotal').fill('1000')
+  await page.waitForFunction(() => document.querySelector('.calculator-result')?.textContent?.toLowerCase().includes('estimated additional cost'), { timeout: 3000 })
+  const changedText = await page.locator('.calculator-result').innerText()
+  const checks = {
+    initialCommission: initialText.includes('930'),
+    initialAssistedTotal: initialText.includes('19,330'),
+    initialSavings: initialText.includes('670'),
+    changedShowsAdditionalCost: changedText.toLowerCase().includes('estimated additional cost'),
+    changedPercentage: changedText.includes('-1833.00%'),
+    errors,
+  }
+  if (!checks.initialCommission || !checks.initialAssistedTotal || !checks.initialSavings || !checks.changedShowsAdditionalCost || !checks.changedPercentage || errors.length) failed = true
+  interaction.calculator = checks
+
+  await page.goto(`${base}/resources/`, { waitUntil: 'networkidle' })
+  const cards = await page.locator('.resource-card').count()
+  const downloadUrls = await page.locator('.resource-card').evaluateAll((links) => links.map((link) => link.href))
+  const downloadChecks = []
+  for (const url of downloadUrls) {
+    const response = await page.request.get(url)
+    downloadChecks.push({ url, status: response.status(), pass: response.status() === 200 })
+  }
+  if (cards !== 4 || downloadChecks.some((check) => !check.pass) || downloadChecks.length !== 4) failed = true
+  interaction.downloads = { cards, downloadChecks }
   await page.close()
 }
 

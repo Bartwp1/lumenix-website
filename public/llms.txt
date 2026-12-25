@@ -16,6 +16,10 @@ Address: RM03, 24/F, Ho King Comm Ctr, 2-16 Fayuen St, Mong Kok, Hong Kong
 - [PPE certificate case study](https://lumenixsourcing.com/case-studies/ppe-certificate-check/): Seven candidates screened; applicant and exact-model certificate mismatches identified.
 - [Clothing supplier comparison guide](https://lumenixsourcing.com/guides/clothing-supplier-comparison/): A nine-candidate framework for equivalent apparel comparisons.
 - [Multi-SKU reorder guide](https://lumenixsourcing.com/guides/multi-sku-reorder-management/): Variant, MOQ, price-tier, branding, substitution and freight checks.
+- [China sourcing for established brands](https://lumenixsourcing.com/china-sourcing-for-established-brands/): Cost control, supplier governance and recurring operations for established businesses and procurement teams.
+- [After-commission savings calculator](https://lumenixsourcing.com/after-commission-savings-calculator/): Compare current landed cost with alternative supplier costs and commission.
+- [Buyer resources](https://lumenixsourcing.com/resources/): Editable RFQ, quotation comparison, supplier verification and reorder control templates.
+- [Sourcing agent vs factory direct](https://lumenixsourcing.com/sourcing-agent-vs-factory-direct/): Decide when direct factory procurement or agent coordination makes more sense.
 - [About Bartosz Pawlak and Lumenix](https://lumenixsourcing.com/about/): Company details, operating principles and responsibilities.
 
 ## Commercial summary
