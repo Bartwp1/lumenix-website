@@ -5,8 +5,9 @@ import { Link, Outlet, useLocation } from 'react-router-dom'
 const navigation = [
   { href: '/supplier-verification-china/', label: 'Verification' },
   { href: '/weekly-replenishment-china/', label: 'Replenishment' },
-  { href: '/china-sourcing-agent-cost/', label: 'Cost guide' },
-  { href: '/case-studies/ppe-certificate-check/', label: 'Evidence' },
+  { href: '/china-sourcing-for-established-brands/', label: 'For businesses' },
+  { href: '/after-commission-savings-calculator/', label: 'Calculator' },
+  { href: '/resources/', label: 'Resources' },
   { href: '/about/', label: 'About' },
 ]
 
@@ -99,7 +100,7 @@ export default function SiteLayout() {
                 <span>0{index + 1}</span>{item.label}<ArrowUpRight aria-hidden="true" />
               </Link>
             ))}
-            <Link to="/#brief"><span>06</span>Start a brief<ArrowUpRight aria-hidden="true" /></Link>
+            <Link to="/#brief"><span>07</span>Start a brief<ArrowUpRight aria-hidden="true" /></Link>
           </nav>
           <p>Hong Kong registered. Working with suppliers across mainland China.</p>
         </div>
@@ -132,6 +133,8 @@ export default function SiteLayout() {
             <p className="footer-label">Services</p>
             <Link to="/supplier-verification-china/">Supplier verification</Link>
             <Link to="/weekly-replenishment-china/">Weekly replenishment</Link>
+            <Link to="/china-sourcing-for-established-brands/">Established businesses</Link>
+            <Link to="/after-commission-savings-calculator/">Savings calculator</Link>
             <Link to="/china-sourcing-agent-cost/">Sourcing costs</Link>
           </div>
           <div>
@@ -139,6 +142,8 @@ export default function SiteLayout() {
             <Link to="/case-studies/ppe-certificate-check/">PPE certificate check</Link>
             <Link to="/guides/clothing-supplier-comparison/">Clothing supplier comparison</Link>
             <Link to="/guides/multi-sku-reorder-management/">Multi-SKU reorders</Link>
+            <Link to="/sourcing-agent-vs-factory-direct/">Factory direct vs agent</Link>
+            <Link to="/resources/">Buyer resources</Link>
           </div>
           <div>
             <p className="footer-label">Company</p>
