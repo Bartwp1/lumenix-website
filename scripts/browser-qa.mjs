@@ -2,7 +2,7 @@ import { chromium } from 'playwright'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
-const base = 'http://127.0.0.1:7100'
+const base = process.env.BASE_URL || 'http://127.0.0.1:7100'
 const routes = [
   '/',
   '/supplier-verification-china/',

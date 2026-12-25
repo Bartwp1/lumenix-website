@@ -11,3 +11,4 @@ src/components/ui/
 src/pages/Home.tsx
 src/App.css
 src/assets/
+.vercel
