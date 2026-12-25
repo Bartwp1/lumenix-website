@@ -31,6 +31,11 @@ jobs:
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
 
+      - name: Pull production project settings
+        run: npx vercel@59.9.1 pull --yes --environment=production --token "$VERCEL_TOKEN"
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+
       - name: Build static website with Vercel
         run: npx vercel@59.9.1 build --prod
         env:
