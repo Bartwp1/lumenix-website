@@ -26,12 +26,21 @@ for (const asset of assets) {
   try {
     await access(destination)
   } catch {
-    const response = await fetch(`${source}/${asset}`)
-    if (!response.ok) throw new Error(`Unable to fetch ${asset}: HTTP ${response.status}`)
-    const contentType = response.headers.get('content-type') || ''
-    if (!contentType.startsWith('image/')) throw new Error(`Unexpected content type for ${asset}: ${contentType}`)
-    await writeFile(destination, Buffer.from(await response.arrayBuffer()))
-    console.log(`Fetched ${localName}`)
+    const candidates = [`${source}/${asset}`, `${source}/images/${localName}`]
+    let downloaded = false
+    let lastStatus = 'unknown'
+    for (const url of candidates) {
+      const response = await fetch(url)
+      lastStatus = response.status
+      if (!response.ok) continue
+      const contentType = response.headers.get('content-type') || ''
+      if (!contentType.startsWith('image/')) continue
+      await writeFile(destination, Buffer.from(await response.arrayBuffer()))
+      console.log(`Fetched ${localName}`)
+      downloaded = true
+      break
+    }
+    if (!downloaded) throw new Error(`Unable to fetch ${asset}: HTTP ${lastStatus}`)
   }
 }
 
