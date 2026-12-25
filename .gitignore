@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+.vite-react-ssg-temp/
+public/images/
+*.log
+.DS_Store
+
+# Unused scaffold files kept locally but excluded from the minimal deployment source
+src/components/ui/
+src/pages/Home.tsx
+src/App.css
+src/assets/
