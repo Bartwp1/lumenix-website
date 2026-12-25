@@ -2,6 +2,7 @@ node_modules/
 dist/
 .vercel/
 .vite-react-ssg-temp/
+tmp/
 public/images/
 *.log
 .DS_Store
